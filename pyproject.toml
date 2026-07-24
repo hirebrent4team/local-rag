@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "local-rag"
+version = "0.1.0"
+description = "A retrieval-augmented generation pipeline that runs entirely locally by default"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "numpy>=2.0",
+    "scikit-learn>=1.5",
+    "rank-bm25>=0.2",
+    "requests>=2.30",
+    "joblib>=1.4",
+]
+
+[project.scripts]
+local-rag = "local_rag.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.16"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/local_rag"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
