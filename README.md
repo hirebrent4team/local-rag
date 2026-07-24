@@ -64,3 +64,12 @@ body sent and the real response parsed. The BM25 test above exists
 specifically because the first implementation had a real bug: it used
 BM25Okapi and a naive `.split()` tokenizer, and a keyword match that
 should have scored positively was silently dropped.
+
+## Other projects in this portfolio
+
+- [ratelimit](https://github.com/hirebrent4team/ratelimit) - Go. Rate limiting middleware library, token bucket and sliding window.
+- [tinylink](https://github.com/hirebrent4team/tinylink) - Node/Express/SQLite. URL shortener REST API.
+- [tinylink-web](https://github.com/hirebrent4team/tinylink-web) - React/TypeScript/Vite. Admin UI for the tinylink API.
+- [disc-shard](https://github.com/hirebrent4team/disc-shard) - Rust. CSV and JSON data wrangling CLI.
+- [k8s-terraform-demo](https://github.com/hirebrent4team/k8s-terraform-demo) - Terraform/Helm/Kubernetes. Terraform-managed Helm release, tested on an ephemeral cluster.
+- [customer-churn-ml](https://github.com/hirebrent4team/customer-churn-ml) - Python/scikit-learn. Churn prediction pipeline with a reproducible train and predict CLI.
