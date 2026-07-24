@@ -1,0 +1,19 @@
+Python is a dynamically typed, interpreted programming language known
+for readability and a large standard library. It is widely used for
+data science, web backends, and scripting. Python's package ecosystem
+is managed through pip and the Python Package Index.
+
+Rust is a statically typed, compiled systems programming language that
+guarantees memory safety without a garbage collector, using an
+ownership and borrowing model checked entirely at compile time. Rust
+programs generally have no runtime overhead for memory management.
+
+Go is a statically typed, compiled language designed at Google for
+simplicity and fast compilation. It has built-in support for
+concurrency through goroutines and channels, and a garbage collector
+tuned for low latency.
+
+TypeScript is a statically typed superset of JavaScript that compiles
+down to plain JavaScript. It adds optional type annotations, interfaces,
+and generics on top of the dynamic language, catching many errors at
+compile time instead of at runtime.

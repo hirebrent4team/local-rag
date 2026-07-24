@@ -1,0 +1,19 @@
+TCP is a connection-oriented transport protocol that guarantees
+in-order, reliable delivery of a byte stream, retransmitting lost
+packets and using a three-way handshake to establish a connection
+before any data is sent.
+
+UDP is a connectionless transport protocol with no delivery guarantees
+and no ordering guarantees, but much lower overhead than TCP. It suits
+applications like video streaming and DNS lookups, where an occasional
+lost packet matters less than low latency.
+
+DNS translates human-readable domain names into IP addresses through a
+hierarchy of servers: root servers, top-level-domain servers, and
+authoritative name servers for the specific domain. Resolvers cache
+results for a time-to-live period to reduce repeated lookups.
+
+TLS encrypts and authenticates a connection on top of TCP, using a
+handshake to agree on a shared symmetric key and verify the server's
+identity against a certificate signed by a trusted certificate
+authority. HTTPS is HTTP carried over a TLS connection.

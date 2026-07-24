@@ -1,0 +1,19 @@
+Relational databases store data in tables made of rows and columns,
+and enforce relationships between tables through foreign keys and
+constraints. PostgreSQL and MySQL are widely used open-source
+relational databases, and both support ACID transactions.
+
+Key-value stores like Redis trade relational structure for very fast
+reads and writes, often used as a cache in front of a slower primary
+database, or for ephemeral data like session state and rate-limit
+counters.
+
+Document databases like MongoDB store semi-structured data as JSON-like
+documents rather than fixed rows and columns, which suits data whose
+shape varies from record to record.
+
+An index speeds up lookups on a column at the cost of slower writes and
+extra storage, since the database has to maintain the index alongside
+the table every time a row changes. A btree index is the default
+choice for most relational databases and works well for equality and
+range queries.
